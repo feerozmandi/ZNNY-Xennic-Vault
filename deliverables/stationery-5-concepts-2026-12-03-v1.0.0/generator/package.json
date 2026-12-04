@@ -1,0 +1,23 @@
+{
+  "name": "znny-stationery-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "تولیدکنندهٔ ست اداری ۵ کانسپت شرکت زر نور نیرو یکتا (Xennic) — HTML → PDF/PNG با Chromium headless",
+  "scripts": {
+    "render": "node src/render.mjs",
+    "render:one": "node src/render.mjs --only=spark",
+    "validate": "node tools/validate.mjs",
+    "verify": "node tools/verify.mjs",
+    "contrast": "node tools/contrast.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/vazirmatn": "^5.3.0",
+    "@sparticuz/chromium": "^158.0.0",
+    "pngjs": "^5.0.0",
+    "puppeteer-core": "^26.0.0",
+    "qrcode": "^1.5.4"
+  }
+}
