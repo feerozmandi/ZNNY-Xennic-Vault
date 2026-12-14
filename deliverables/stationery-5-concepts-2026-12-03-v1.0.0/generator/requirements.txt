@@ -1,0 +1,4 @@
+# برای متن روی کمان در مهر (arc_text.py)
+uharfbuzz==0.57.0
+fonttools==4.69.1
+brotli==1.2.1
